@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-27T23:19:31+00:00",
+ "generated_utc": "2026-11-28T23:19:40+00:00",
  "window_hours": 48,
  "status": [
   {
@@ -9,7 +9,7 @@
    "http": 200,
    "ok": true,
    "total": 30,
-   "kept": 4,
+   "kept": 3,
    "undated": 0
   },
   {
@@ -19,7 +19,7 @@
    "http": 200,
    "ok": true,
    "total": 20,
-   "kept": 6,
+   "kept": 5,
    "undated": 0
   },
   {
@@ -29,7 +29,7 @@
    "http": 200,
    "ok": true,
    "total": 32,
-   "kept": 6,
+   "kept": 4,
    "undated": 0
   },
   {
@@ -49,7 +49,7 @@
    "http": 200,
    "ok": true,
    "total": 25,
-   "kept": 6,
+   "kept": 2,
    "undated": 0
   },
   {
@@ -59,7 +59,7 @@
    "http": 200,
    "ok": true,
    "total": 25,
-   "kept": 5,
+   "kept": 3,
    "undated": 0
   },
   {
@@ -69,7 +69,7 @@
    "http": 200,
    "ok": true,
    "total": 10,
-   "kept": 4,
+   "kept": 2,
    "undated": 0
   },
   {
@@ -79,7 +79,7 @@
    "http": 301,
    "ok": true,
    "total": 10,
-   "kept": 2,
+   "kept": 0,
    "undated": 0
   },
   {
@@ -89,7 +89,7 @@
    "http": 200,
    "ok": true,
    "total": 10,
-   "kept": 1,
+   "kept": 0,
    "undated": 0
   },
   {
@@ -109,7 +109,7 @@
    "http": 200,
    "ok": true,
    "total": 5,
-   "kept": 1,
+   "kept": 0,
    "undated": 0
   },
   {
@@ -119,7 +119,7 @@
    "http": 200,
    "ok": true,
    "total": 15,
-   "kept": 10,
+   "kept": 7,
    "undated": 0
   },
   {
@@ -159,7 +159,7 @@
    "http": 200,
    "ok": true,
    "total": 30,
-   "kept": 9,
+   "kept": 6,
    "undated": 0
   },
   {
@@ -189,11 +189,203 @@
    "http": 200,
    "ok": true,
    "total": 15,
-   "kept": 15,
+   "kept": 13,
    "undated": 0
   }
  ],
  "items": [
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+   "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+   "published_utc": "2026-11-28T20:51+00:00",
+   "summary": "<img alt=\"In this episode of The New Stack Podcast, recorded at KubeCon + CloudNativeCon North America 2026, Matt Burns speaks with CloudBolt CEO, Alexander Thomson and CloudBolt COO, Yasmin Rajabi about GPU optimization, Kubernetes resource management and building trust in AI-driven automation.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewsta"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "Construction begins on AI data center for Leipzig University, Germany",
+   "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+   "published_utc": "2026-11-28T18:00+00:00",
+   "summary": "<p>Facility being constructed at Alte Messe</p>"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI",
+   "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
+   "published_utc": "2026-11-28T17:51+00:00",
+   "summary": "<p>The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Model intelligence is one part of that equation. The architecture surrounding it will determine how much of the promise becomes productive work. [&#8230;]</p>\n<p>The post <a href=\"https://silico"
+  },
+  {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "published_utc": "2026-11-28T17:45+00:00",
+   "summary": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here prev"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "published_utc": "2026-11-28T17:45+00:00",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+   "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+   "published_utc": "2026-11-28T17:00+00:00",
+   "summary": "<img alt=\"Glowing cyan and magenta vertical light bars forming a wave on black, symbolizing cybersecurity intelligence.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/48b6fb80-mohamed-nohassi-ucrp-8xzz_m-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>One of the most impo"
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+   "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-11-28T16:00+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg\" /><p>To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 mill"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+   "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+   "published_utc": "2026-11-28T16:00+00:00",
+   "summary": "<img alt=\"Abstract 3D digital render of purple light intersecting dark glass, symbolizing shadow AI use.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/8a3c9a20-pawel-czerwinski-njdgei7xema-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Unsanctioned AI use is now a major"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
+   "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+   "published_utc": "2026-11-28T16:00+00:00",
+   "summary": "<p>As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience</p>"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "published_utc": "2026-11-28T15:32+00:00",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+   "url": "https://thenewstack.io/karpathy-claude-code-map/",
+   "published_utc": "2026-11-28T15:30+00:00",
+   "summary": "<img alt=\"Abstract landscape\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"683\" src=\"https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hour"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+   "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+   "published_utc": "2026-11-28T12:00+00:00",
+   "summary": "<p>The new plan is designed to boost the sustainability and efficiency of projects in the capital city</p>"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "published_utc": "2026-11-28T11:57+00:00",
+   "summary": "<p>Article URL: <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\">https://malspark.com/blog/malicious-gguf-models-hugging-face/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676752\">https://news.ycombinator.com/item?id=50676752</a></p>\n<p>Points: 242</p>\n<p># Comments: 75</p>"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
+   "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
+   "published_utc": "2026-11-28T11:00+00:00",
+   "summary": "<p>The infrastructure layer nobody measures until it fails</p>"
+  },
+  {
+   "category": "iot",
+   "source": "IoT Insider",
+   "title": "Why interoperability is becoming the next challenge for medical IoT",
+   "url": "https://www.iotinsider.com/industries/healthcare/why-interoperability-is-becoming-the-next-challenge-for-medical-iot/",
+   "published_utc": "2026-11-28T08:32+00:00",
+   "summary": "Operating theatres and intensive care units are filled with sophisticated connected medical devices. Yet many still operate as isolated systems rather than intelligent, integrated clinical environments. Modern hospitals do not suffer from a lack of technology. They suffer from a lack of coordinated system behaviour. A high acuity environment contains patient monitors, ventilators, anaesthesia work"
+  },
+  {
+   "category": "iot",
+   "source": "CNX Software",
+   "title": "VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux",
+   "url": "https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/",
+   "published_utc": "2026-11-28T08:06+00:00",
+   "summary": "<div><img alt=\"VZMORE iX9 Max Ubuntu 26.04 review\" class=\"attachment-medium size-medium wp-post-image\" height=\"479\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/VZMORE-iX9-Max-Ubuntu-26.04-review-720x479.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>After checking out the hardware with an unboxing and a teardown of the VZMORE iX9 Max mini PC in the first part of the rev"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "Spain's NxN acquires hosting and services firm Occentus Networks",
+   "url": "https://www.datacenterdynamics.com/en/news/spains-nxn-acquires-hosting-and-services-firm-occentus-networks/",
+   "published_utc": "2026-11-28T08:00+00:00",
+   "summary": "<p>Acquisition brings in ten professionals, including founders Lucía Mundina and Daniel Rodríguez</p>"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "Sponsored: When batteries fail, can data centers contain the fire?",
+   "url": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
+   "published_utc": "2026-11-28T08:00+00:00",
+   "summary": "<p>What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition</p>"
+  },
+  {
+   "category": "devops",
+   "source": "InfoQ DevOps",
+   "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+   "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
+   "published_utc": "2026-11-28T07:57+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg\" /><p>AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability."
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+   "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-11-28T06:47+00:00",
+   "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview.</p> <i>By Steef-Jan Wiggers</i"
+  },
+  {
+   "category": "devops",
+   "source": "InfoQ DevOps",
+   "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+   "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
+   "published_utc": "2026-11-28T06:47+00:00",
+   "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview.</p> <i>By Steef-Jan Wiggers</i"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+   "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+   "published_utc": "2026-11-28T01:32+00:00",
+   "summary": "<p>Article URL: <a href=\"https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai\">https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50673521\">https://news.ycombinator.com/item?id=50673521</a></p>\n<p>Points: 218</p>\n<p># Comments: 178</p>"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Report links Alice Huang to Chinese firms with smuggled Nvidia chips",
+   "url": "https://siliconangle.com/2026/11/27/report-links-alice-huang-to-chinese-firms-with-smuggled-nvidia-chips/",
+   "published_utc": "2026-11-28T00:13+00:00",
+   "summary": "<p>An investigation has linked Alice Huang, the woman at the center of the Nvidia Corp. controversy, to Chinese firms that reportedly possess smuggled chips. Bloomberg researched the firms in question by reviewing regulatory documents from China. The paper published the results of its analysis today. In October, the New York Times revealed that Nvidia chief [&#8230;]</p>\n<p>The post <a href=\"https"
+  },
+  {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "datasette-charts 0.4a0",
+   "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "published_utc": "2026-11-27T23:57+00:00",
+   "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p>\n        <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a b"
+  },
   {
    "category": "infra",
    "source": "SiliconANGLE",
@@ -240,7 +432,7 @@
    "title": "I'm Scared of AI",
    "url": "https://thesoapbox.email/archive/3",
    "published_utc": "2026-11-27T17:45+00:00",
-   "summary": "<p>Article URL: <a href=\"https://thesoapbox.email/archive/3\">https://thesoapbox.email/archive/3</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669561\">https://news.ycombinator.com/item?id=50669561</a></p>\n<p>Points: 198</p>\n<p># Comments: 233</p>"
+   "summary": "<p>Article URL: <a href=\"https://thesoapbox.email/archive/3\">https://thesoapbox.email/archive/3</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50669561\">https://news.ycombinator.com/item?id=50669561</a></p>\n<p>Points: 218</p>\n<p># Comments: 253</p>"
   },
   {
    "category": "infra",
@@ -459,60 +651,12 @@
    "summary": "<p>Telco’s footprint currently totals 9.1MW across six facilities</p>"
   },
   {
-   "category": "infra",
-   "source": "Data Center Dynamics",
-   "title": "Galaxy Digital files for next phase of development at Helios data center campus in Texas",
-   "url": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/",
-   "published_utc": "2026-11-27T13:40+00:00",
-   "summary": "<p>Company looks to build another building at CoreWeave-leased campus</p>"
-  },
-  {
-   "category": "infra",
-   "source": "Data Center Dynamics",
-   "title": "NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation",
-   "url": "https://www.datacenterdynamics.com/en/news/neuralsat-raises-32m-pre-seed-on-72-satellite-50gbps-data-relay-processing-constellation/",
-   "published_utc": "2026-11-27T13:30+00:00",
-   "summary": "<p>Startup offers European compute-ready orbital access and data network to unlock LEO power in the EU</p>"
-  },
-  {
-   "category": "infra",
-   "source": "Data Center Dynamics",
-   "title": "BT in British AI-RAN 'first' with Ericsson",
-   "url": "https://www.datacenterdynamics.com/en/news/bt-in-british-ai-ran-first-with-ericsson/",
-   "published_utc": "2026-11-27T13:20+00:00",
-   "summary": "<p>EE arm deploys Ericsson's AI-native Scheduler for Link Adaptation across London</p>"
-  },
-  {
    "category": "iot",
    "source": "IoT Business News",
    "title": "Scaling IoT Deployments: 5 Software Challenges Beyond the Pilot",
    "url": "https://iotbusinessnews.com/2026/11/27/scaling-iot-deployments-5-software-challenges-beyond-the-pilot/",
    "published_utc": "2026-11-27T13:07+00:00",
    "summary": "<p><img alt=\"Scaling IoT Deployments: 5 Software Challenges Beyond the Pilot\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2024/06/software-coding-testing-iot.jpg\" width=\"800\" /></p>\n<p>Scaling IoT deployments from pilot to thousands of devices reveals software challenges in provisioning, firmware updates, message ha"
-  },
-  {
-   "category": "infra",
-   "source": "Data Center Dynamics",
-   "title": "FCC approves SpaceX application to deploy one million satellites for data centers in space",
-   "url": "https://www.datacenterdynamics.com/en/news/fcc-approves-spacex-application-to-deploy-one-million-satellites-for-data-centers-in-space/",
-   "published_utc": "2026-11-27T13:00+00:00",
-   "summary": "<p>Regulator gives green light for massive constellation</p>"
-  },
-  {
-   "category": "infra",
-   "source": "Data Center Dynamics",
-   "title": "UAE's BitHash targets AI data centers, eyes 250MW project in Oman",
-   "url": "https://www.datacenterdynamics.com/en/news/uaes-bithash-targets-ai-data-centers-eyes-250mw-project-in-oman/",
-   "published_utc": "2026-11-27T12:50+00:00",
-   "summary": "<p>Another cryptominer plans AI capacity</p>"
-  },
-  {
-   "category": "infra",
-   "source": "Data Center Dynamics",
-   "title": "Helios Solar and Galaxy Venus Data Center sign MoU to explore solar supply for data center in Perak, Malaysia",
-   "url": "https://www.datacenterdynamics.com/en/news/helios-solar-and-galaxy-venus-data-center-sign-mou-to-explore-solar-supply-for-data-center-in-perak-malaysia/",
-   "published_utc": "2026-11-27T12:30+00:00",
-   "summary": "<p>Tied to Helios' up to 1GW solar project in Gua Musang, Malaysia</p>"
   },
   {
    "category": "devops",
@@ -536,7 +680,7 @@
    "title": "AI on brink of making online security useless, mathematicians fear",
    "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
    "published_utc": "2026-11-27T11:09+00:00",
-   "summary": "<p><a href=\"https://archive.ph/4hRp8\" rel=\"nofollow\">https://archive.ph/4hRp8</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665488\">https://news.ycombinator.com/item?id=50665488</a></p>\n<p>Points: 115</p>\n<p># Comments: 149</p>"
+   "summary": "<p><a href=\"https://archive.ph/4hRp8\" rel=\"nofollow\">https://archive.ph/4hRp8</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50665488\">https://news.ycombinator.com/item?id=50665488</a></p>\n<p>Points: 119</p>\n<p># Comments: 165</p>"
   },
   {
    "category": "swe",
@@ -632,7 +776,7 @@
    "title": "Group chat where your AI talks behind your back",
    "url": "https://construct22.com/",
    "published_utc": "2026-11-27T06:44+00:00",
-   "summary": "<p>Article URL: <a href=\"https://construct22.com/\">https://construct22.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50663595\">https://news.ycombinator.com/item?id=50663595</a></p>\n<p>Points: 672</p>\n<p># Comments: 279</p>"
+   "summary": "<p>Article URL: <a href=\"https://construct22.com/\">https://construct22.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50663595\">https://news.ycombinator.com/item?id=50663595</a></p>\n<p>Points: 729</p>\n<p># Comments: 294</p>"
   },
   {
    "category": "iot",
@@ -651,356 +795,20 @@
    "summary": "<p>Enterprise software giant SAP SE is reportedly planning to lay off at least 10,000 employees, or more than 9% of its workforce.  Bloomberg today cited sources as saying that the scope of the restructuring initiative is still subject to change. According to the publication, SAP and a labor council in its home country of Germany [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/11/"
   },
   {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "datasette-mcp 0.4",
+   "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+   "published_utc": "2026-11-27T00:26+00:00",
+   "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-mcp/releases/tag/0.4\">datasette-mcp 0.4</a></p>\n        <p>Fixed for compatibility with <a href=\"https://docs.datasette.io/en/latest/changelog.html#a44-2026-11-22\">Datasette 1.0a44</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/model-context-protocol\">model-context-protocol</a>, <a href=\"https"
+  },
+  {
    "category": "infra",
    "source": "SiliconANGLE",
    "title": "Wireless networking chip startup Altair nabs $100M investment",
    "url": "https://siliconangle.com/2026/11/26/wireless-networking-chip-startup-altair-nabs-100m-investment/",
    "published_utc": "2026-11-26T23:38+00:00",
    "summary": "<p>Altair Semiconductor Ltd., a supplier of wireless networking chips for connected devices, today announced that it has raised $100 million in funding. Maverick Silicon led the Series A round. It was reportedly joined by Pitango, which invested $50 million in Altair when it spun out of Sony Corp. earlier this year. The Japanese electronics giant [&#8230;]</p>\n<p>The post <a href=\"https://silicona"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "AI made self-hosting fun again",
-   "url": "https://janlukas.blog/posts/ai-self-hosting",
-   "published_utc": "2026-11-26T21:47+00:00",
-   "summary": "<p>Article URL: <a href=\"https://janlukas.blog/posts/ai-self-hosting\">https://janlukas.blog/posts/ai-self-hosting</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50660180\">https://news.ycombinator.com/item?id=50660180</a></p>\n<p>Points: 1086</p>\n<p># Comments: 500</p>"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Report sheds light on China ties of some US-based Nvidia partners",
-   "url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
-   "published_utc": "2026-11-26T21:13+00:00",
-   "summary": "<p>An investigation has shed light on links between some Nvidia Corp. partners and companies that are based in China or are accused of breaching export controls. The analysis was carried out by C4ADS, a Washington, D.C.-based nonprofit, at the request of CBS News. The outlet published the findings Wednesday evening. The first focus of the [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "published_utc": "2026-11-26T21:06+00:00",
-   "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]"
-  },
-  {
-   "category": "devops",
-   "source": "The New Stack",
-   "title": "Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill.",
-   "url": "https://thenewstack.io/cloudflare-agent-search-endpoint/",
-   "published_utc": "2026-11-26T18:46+00:00",
-   "summary": "<img alt=\"An illustration depicting an AI bot searching for information.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/7ea76efc-growtika-o7uvqahgeos-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Cloudflare has announced a new feature that makes it easier for AI agents "
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-   "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-   "published_utc": "2026-11-26T17:58+00:00",
-   "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Tracking Diseases Cured by AI",
-   "url": "https://diseasescuredbyai.com/",
-   "published_utc": "2026-11-26T17:16+00:00",
-   "summary": "<p>Article URL: <a href=\"https://diseasescuredbyai.com/\">https://diseasescuredbyai.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50657307\">https://news.ycombinator.com/item?id=50657307</a></p>\n<p>Points: 319</p>\n<p># Comments: 195</p>"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "QCon San Francisco 2026: How to Kill the Code Review",
-   "url": "https://www.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-11-26T17:16+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/qcon-sf-26-kill-code-review/en/headerimage/generatedHeaderImage-1795712695641.jpg\" /><p>Ankit Jain of Aviator told QCon San Francisco 2026 that line-by-line code review is already fading, since most review comments concern knowledge sharing rather than defects and over 75% of PRs merge without human review. He proposed six layers: argue, capture, codify"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-   "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-   "published_utc": "2026-11-26T17:15+00:00",
-   "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]"
-  },
-  {
-   "category": "iot",
-   "source": "Embedded.com",
-   "title": "Spark Microsystems Unveils Dual-Radio Platform for Wireless Gaming",
-   "url": "https://www.embedded.com/spark-microsystems-unveils-dual-radio-platform-for-wireless-gaming/",
-   "published_utc": "2026-11-26T17:00+00:00",
-   "summary": "<p>Spark Microsystems has launched a new gaming peripherals platform in collaboration with Nordic Semiconductor to accelerate the development of wireless gaming devices. The new ultra-low-power platform combines Nordic Semiconductor's nRF54LM20 wireless SoC, part of the nRF54 Series, with Spark's SR1120 wireless transceiver. The integration of the nRF54LM20 wireless SoC and SR1120 wireless transce"
-  },
-  {
-   "category": "devops",
-   "source": "The New Stack",
-   "title": "AI wrote the code. Can your test data tell you if it works?",
-   "url": "https://thenewstack.io/protecting-enterprise-ai-data/",
-   "published_utc": "2026-11-26T16:18+00:00",
-   "summary": "<img alt=\"Monochrome abstract grid warped by a deep distortion, symbolizing structural tension and system boundaries.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"540\" src=\"https://cdn.thenewstack.io/media/2026/07/a0f6a841-osarugue-igbinoba-eqscha021_q-unsplash-1024x540.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>As organizations inv"
-  },
-  {
-   "category": "devops",
-   "source": "The New Stack",
-   "title": "A developer ran 50 agents at once. Then his Mac became the bottleneck.",
-   "url": "https://thenewstack.io/ai-agents-remote-sandboxes/",
-   "published_utc": "2026-11-26T16:12+00:00",
-   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"682\" src=\"https://cdn.thenewstack.io/media/2026/11/6882ae6f-sara-oliveira-mxjjirhgzfu-unsplash-1024x682.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>As developers move from working with individual AI coding agents to orchestrating dozens of concurrent sessions, the hardware they "
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-   "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-   "published_utc": "2026-11-26T15:23+00:00",
-   "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "Quoting Jack Despain Zhou",
-   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "published_utc": "2026-11-26T15:09+00:00",
-   "summary": "<blockquote cite=\"https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude\"><p>Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attach"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Business News",
-   "title": "Smart Homes in Europe and North America to Exceed 200 Million by 2030",
-   "url": "https://iotbusinessnews.com/2026/11/26/smart-homes-in-europe-and-north-america-to-exceed-200-million-by-2030/",
-   "published_utc": "2026-11-26T13:53+00:00",
-   "summary": "<p><img alt=\"Smart Homes in Europe and North America to Exceed 200 Million by 2030\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2023/01/iot-for-smart-homes.jpg\" width=\"800\" /></p>\n<p>Smart home adoption in Europe and North America is projected to reach over 200 million households by 2030, with growth fueled by integ"
-  },
-  {
-   "category": "iot",
-   "source": "RCR Wireless",
-   "title": "ISAC, and the (5G version of the) 6G trick to make networks see",
-   "url": "https://rcrwireless.com/20261126/6g/isac-and-the-5g-version-of-the-6g-trick-to-make-networks-see",
-   "published_utc": "2026-11-26T13:18+00:00",
-   "summary": "ISAC is interesting for two reasons: it gives late-era 5G something genuinely new, rather than simply making existing networks faster; and it offers a route to develop and commercialize a&#8230;"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Business News",
-   "title": "Embedded Voice Interfaces: Bringing Context-Aware AI Assistants to Edge Devices",
-   "url": "https://iotbusinessnews.com/2026/11/26/embedded-voice-interfaces-bringing-context-aware-ai-assistants-to-edge-devices/",
-   "published_utc": "2026-11-26T13:17+00:00",
-   "summary": "<p><img alt=\"Embedded Voice Interfaces: Bringing Context-Aware AI Assistants to Edge Devices\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2026/11/smart-voice-assistant-for-IoT.jpg\" width=\"800\" /></p>\n<p>Embedded voice interfaces bring context-aware AI assistants to edge devices, enhancing command accuracy, reducing "
-  },
-  {
-   "category": "iot",
-   "source": "Embedded.com",
-   "title": "Microchip AVR SD MCUs Achieve UL Recognition",
-   "url": "https://www.embedded.com/microchip-avr-sd-mcus-achieve-ul-recognition/",
-   "published_utc": "2026-11-26T13:00+00:00",
-   "summary": "<p>The AVR SD family of microcontrollers (MCUs) from Microchip Technology Inc. has achieved UL Recognition for Components to the UL/CSA/IEC 60730-2-5 Class C standards for automatic electrical controls for household appliances and similar use. These UL-recognized MCUs can help simplify system certification efforts when integrated into compliant product designs, reducing compliance risk. IEC 60730 "
-  },
-  {
-   "category": "iot",
-   "source": "IoT Business News",
-   "title": "How IoT Security Monitoring Supports After-Hours Property Operations",
-   "url": "https://iotbusinessnews.com/2026/11/26/how-iot-security-monitoring-supports-after-hours-property-operations/",
-   "published_utc": "2026-11-26T12:57+00:00",
-   "summary": "<p><img alt=\"How IoT Security Monitoring Supports After-Hours Property Operations\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2026/11/smart-property-surveillance.jpg\" width=\"800\" /></p>\n<p>IoT security monitoring supports after-hours property operations by integrating live video, sensors, and access control to prov"
-  },
-  {
-   "category": "devops",
-   "source": "The New Stack",
-   "title": "Some software engineers aren’t even downloading code anymore — here’s how they work instead",
-   "url": "https://thenewstack.io/cognition-devin-automated-engineering/",
-   "published_utc": "2026-11-26T12:53+00:00",
-   "summary": "<img alt=\"silhouette of engineer\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/11/b4387bc3-chris-yang-1tns_bvy9jk-unsplash-1-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Some engineers joining Cognition no longer set up local development environments. Instead, Devin has become th"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Business News",
-   "title": "Why Consistent UI Design Matters for IoT Platforms",
-   "url": "https://iotbusinessnews.com/2026/11/26/why-consistent-ui-design-matters-for-iot-platforms/",
-   "published_utc": "2026-11-26T11:47+00:00",
-   "summary": "<p><img alt=\"Why Consistent UI Design Matters for IoT Platforms\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2026/11/IoT-dashboard-with-icons.jpg\" width=\"800\" /></p>\n<p>Consistent UI design is crucial for IoT platforms, improving usability and operational clarity by unifying iconography and visual elements across de"
-  },
-  {
-   "category": "mgmt",
-   "source": "InfoQ Culture & Methods",
-   "title": "Building a Production-Ready Culture and Skills through SRE-Based Training",
-   "url": "https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Culture+%26+Methods",
-   "published_utc": "2026-11-26T11:09+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/SRE-based-training/en/headerimage/header-1795590551520.jpg\" /><p>Training can act as a confidence engine, turning repeated behaviors into habits and culture.  We can tailor training programs that equip developers and operators with the skills to run their services in line with the organization’s maturity and growth, and apply SRE principles to the train"
-  },
-  {
-   "category": "devops",
-   "source": "InfoQ DevOps",
-   "title": "Building a Production-Ready Culture and Skills through SRE-Based Training",
-   "url": "https://www.infoq.com/news/2026/11/SRE-based-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
-   "published_utc": "2026-11-26T11:09+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/SRE-based-training/en/headerimage/header-1795590551520.jpg\" /><p>Training can act as a confidence engine, turning repeated behaviors into habits and culture.  We can tailor training programs that equip developers and operators with the skills to run their services in line with the organization’s maturity and growth, and apply SRE principles to the train"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell",
-   "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-11-26T11:00+00:00",
-   "summary": "<img src=\"https://res.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/en/mediumimage/rachel-shalo-medium-1793801102883.jpeg\" /><p>Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparamete"
-  },
-  {
-   "category": "iot",
-   "source": "CNX Software",
-   "title": "VZMORE iX9 Max review – Part 2: An Intel Core Ultra 9 185H Windows 11 mini PC tested with different power modes",
-   "url": "https://www.cnx-software.com/2026/11/26/vzmore-ix9-max-review-part-2-an-intel-core-ultra-9-185h-windows-11-mini-pc-tested-with-different-power-modes/",
-   "published_utc": "2026-11-26T10:06+00:00",
-   "summary": "<div><img alt=\"VZMORE iX9 Max mini PC review Windows 11\" class=\"attachment-medium size-medium wp-post-image\" height=\"482\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/VZMORE-iX9-Max-mini-PC-review-Windows-11-720x482.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>When we checked out the hardware of the VZMORE iX9 Max mini PC with an unboxing and a teardown in this first p"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-   "published_utc": "2026-11-26T09:44+00:00",
-   "summary": "<p>Article URL: <a href=\"https://techstackups.com/articles/google-workspace-ai-agents-mcp/\">https://techstackups.com/articles/google-workspace-ai-agents-mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50653477\">https://news.ycombinator.com/item?id=50653477</a></p>\n<p>Points: 420</p>\n<p># Comments: 330</p>"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Insider",
-   "title": "How 6G will turn cellular networks into massive IoT sensing systems",
-   "url": "https://www.iotinsider.com/industries/communications/how-6g-will-turn-cellular-networks-into-massive-iot-sensing-systems/",
-   "published_utc": "2026-11-26T09:29+00:00",
-   "summary": "6G networks are set to do more than connect devices. They are being designed to sense the physical world as well. This capability, known as Integrated Sensing and Communications (ISAC), could turn existing cellular infrastructure into a distributed sensor network, enabling applications such as smart city monitoring, industrial automation, drone detection, and real-time movement tracking.&#8230;"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Insider",
-   "title": "New India Regional Forum to strengthen trust in nation’s digital future",
-   "url": "https://www.iotinsider.com/industries/security/new-india-regional-forum-to-strengthen-trust-in-nations-digital-future/",
-   "published_utc": "2026-11-26T09:13+00:00",
-   "summary": "India’s technology ambitions demand a foundation of trust. To help advance that vision, the Trusted Computing Group (TCG) has announced the launch of its India Regional Forum (TCG-IRF), bringing together industry, government, and researchers to strengthen the security of Indian innovation. TCG-IRF will achieve this by advancing the adoption of trusted computing technologies, helping Indian&#8230;"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Insider",
-   "title": "How do you test a fleet of 100,000 connected devices?",
-   "url": "https://www.iotinsider.com/iot-insights/technical-insights/how-do-you-test-a-fleet-of-100000-connected-devices/",
-   "published_utc": "2026-11-26T08:41+00:00",
-   "summary": "Rolling out an IoT product is one thing. Proving that 100,000 connected devices will keep working reliably after every update is something else entirely. For companies managing connected devices at scale, the real challenge isn’t building a single sensor or gateway – it’s ensuring thousands can be connected, monitored, updated, and managed simultaneously. Every hardware&#8230;"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": ".NET MAUI 11 Makes CoreCLR the Default Runtime and Adds Incremental XAML Hot Reload",
-   "url": "https://www.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-11-26T08:00+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/dotnet-maui-11-coreclr-hotreload/en/headerimage/header-1795560880894.jpg\" /><p>Microsoft released .NET 11 with a .NET MAUI update focused on product quality. CoreCLR is now the default runtime on all platforms, and XAML gets incremental hot reload, implicit namespaces and faster resource dictionaries. The release also adds device test templates and pass"
-  },
-  {
-   "category": "mgmt",
-   "source": "LeadDev",
-   "title": "Engineering leaders can’t prove AI is paying off",
-   "url": "https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&utm_medium=RSS",
-   "published_utc": "2026-11-26T07:52+00:00",
-   "summary": "<p>What 165 engineering leaders told us at LeadDev Berlin 2026.</p>\n<p>The post <a href=\"https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&#038;utm_medium=RSS\">Engineering leaders can’t prove AI is paying off</a> appeared first on <a href=\"https://leaddev.com\">LeadDev</a>.</p>"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Mock Service Worker Releases v3.0 with ESM-Only Build, Socket-Based Interception and GraphQL Subs",
-   "url": "https://www.infoq.com/news/2026/11/mock-service-worker-v3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-11-26T06:59+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/mock-service-worker-v3/en/headerimage/generatedHeaderImage-1795626212829.jpg\" /><p>Mock Service Worker 3.0 is now ESM-only, requires Node.js 22 or later, and cuts package size from 416KB to 234KB. It adds GraphQL subscription support, protocol-specific entrypoints, and an experimental defineNetwork API. Node.js interception now works at the TCP and TLS "
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance",
-   "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-11-26T06:45+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/microsoft-ignite-2026-recap/en/headerimage/generatedHeaderImage-1795605995597.jpg\" /><p>At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include Cobalt 200 VMs, Azure HorizonDB, a continuous improvement loop in F"
-  },
-  {
-   "category": "devops",
-   "source": "InfoQ DevOps",
-   "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance",
-   "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=DevOps",
-   "published_utc": "2026-11-26T06:45+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/11/microsoft-ignite-2026-recap/en/headerimage/generatedHeaderImage-1795605995597.jpg\" /><p>At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include Cobalt 200 VMs, Azure HorizonDB, a continuous improvement loop in F"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "published_utc": "2026-11-26T06:08+00:00",
-   "summary": "<p><strong><a href=\"https://www.sqlite.org/rsync.html\">sqlite3_rsync: Database Remote-Copy Tool For SQLite</a></strong></p>\nThis additional SQLite tool has been around for a while now - it was added as \"experimental\" <a href=\"https://www.sqlite.org/releaselog/3_47_0.html\">in SQLite 3.47.0 in October 2024</a> and enhanced in <a href=\"https://www.sqlite.org/releaselog/3_50_0.html\">SQLite 3.50.0 in M"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "published_utc": "2026-11-26T05:08+00:00",
-   "summary": "<p><a href=\"https://news.ycombinator.com/item?id=50647673#50651685\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50647673\">The New York Times warns photographers not to update Photoshop over AI features</a> &mdash; Hacker News.</p><p>I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they coul"
-  },
-  {
-   "category": "iot",
-   "source": "CNX Software",
-   "title": "CamThink NeoEyes NE301 & NE302 Edge AI cameras get Wi-Fi HaLow connectivity for indoor and outdoor deployments (Sponsored)",
-   "url": "https://www.cnx-software.com/2026/11/26/camthink-neoeyes-ne301-ne302-edge-ai-cameras-get-wi-fi-halow-connectivity-for-indoor-and-outdoor-deployments/",
-   "published_utc": "2026-11-26T04:00+00:00",
-   "summary": "<div><img alt=\"CamThink NeoEyes NE301 NE302 WiFi HaLow Edge AI cameras\" class=\"attachment-medium size-medium wp-post-image\" height=\"630\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/CamThink-NeoEyes-NE301-NE302-WiFi-HaLow-Edge-AI-cameras-720x630.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>CamThink has updated its NE301 and NE302 Edge AI cameras with long-range Wi-Fi H"
-  },
-  {
-   "category": "iot",
-   "source": "CNX Software",
-   "title": "Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU",
-   "url": "https://www.cnx-software.com/2026/11/26/banana-pi-bpi-m2c-sbc-features-unisoc-uis7885-soc-with-5g-cellular-connectivity-8-tops-npu/",
-   "published_utc": "2026-11-26T03:29+00:00",
-   "summary": "<div><img alt=\"Banana Pi BPI-M2C\" class=\"attachment-medium size-medium wp-post-image\" height=\"466\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/11/Banana-Pi-BPI-M2C-720x466.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>I don&#8217;t think we&#8217;ve ever seen an SBC based on a UNISOC mobile chip, but the Banana Pi BPI-M2C offers exactly that, with a UIS7885 octa-core Arm "
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Your AI agents can be fully authorized and still do damage",
-   "url": "https://siliconangle.com/2026/11/25/your-ai-agents-can-be-fully-authorized-and-still-do-damage/",
-   "published_utc": "2026-11-26T02:52+00:00",
-   "summary": "<p>For as long as we’ve had enterprise security, it&#8217;s been organized around one question: Who is allowed to do what? Identity, zero trust and least privilege all exist to answer that question. The internet and mobile disrupted the landscape by bringing more people and devices onto the network, but the underlying problem remained. Artificial intelligence [&#8230;]</p>\n<p>The post <a href=\"htt"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "New York bans AI toys amid concern after stuffed animals going rogue",
-   "url": "https://siliconangle.com/2026/11/25/new-york-bans-ai-toys-amid-concern-after-stuffed-animals-going-rogue/",
-   "published_utc": "2026-11-26T01:46+00:00",
-   "summary": "<p>New York Governor Kathy Hochul today signed legislation that will impose a five-year ban on children’s toys powered by artificial intelligence chatbots, amid fears that dolls, robots and stuffed animals might be leading children astray or discussing X-rated themes. “It’s my job to put New York families first,” said Hochul, who explained as a mother [&#8230;]</p>\n<p>The post <a href=\"https://sil"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation",
-   "url": "https://siliconangle.com/2026/11/25/voice-ai-startup-elevenlabs-reportedly-seeking-new-funding-at-33b-valuation/",
-   "published_utc": "2026-11-26T01:42+00:00",
-   "summary": "<p>Artificial intelligence developer ElevenLabs Inc. is reportedly in early talks to raise capital at a $33 billion valuation. Bloomberg today cited sources as saying that the company plans to close the round in the first quarter of 2027. According to the report, some investors are pushing for the raise to happen sooner. That hints the [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/20"
-  },
-  {
-   "category": "iot",
-   "source": "RCR Wireless",
-   "title": "T-Mobile teases “world’s first” AI-RAN test before year-end",
-   "url": "https://rcrwireless.com/20261125/ai/t-mobile-ai-ran-test-year-end",
-   "published_utc": "2026-11-26T00:01+00:00",
-   "summary": "There are a lot of things we don&#8217;t know about the big AI-RAN reveal In sum &#8211; what to know: T-Mobile will reveal another AI-RAN test before the end of&#8230;"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "US intelligence agencies reportedly brief Congress about Alice Huang",
-   "url": "https://siliconangle.com/2026/11/25/us-intelligence-agencies-reportedly-brief-congress-about-alice-huang/",
-   "published_utc": "2026-11-25T23:53+00:00",
-   "summary": "<p>U.S. intelligence agencies reportedly briefed Congressional staffers about Alice Huang, the cloud executive at the center of the Jensen Huang controversy. The classified discussion took place on Tuesday, sources told the New York Times and the Wall Street Journal today. It was attended by staff members of the House and Senate intelligence committees. The briefing [&#8230;]</p>\n<p>The post <a hr"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "Quoting Scott Aaronson",
-   "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-   "published_utc": "2026-11-25T23:26+00:00",
-   "summary": "<blockquote cite=\"https://scottaaronson.blog/?p=10379\"><p>It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you <e"
   }
  ]
 }
