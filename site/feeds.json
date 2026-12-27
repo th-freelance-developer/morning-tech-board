@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T23:19:16+00:00",
+ "generated_utc": "2026-12-27T23:19:14+00:00",
  "window_hours": 48,
  "status": [
   {
@@ -20,7 +20,7 @@
    "used_url": "https://hnrss.org/newest?q=AI&points=100",
    "ok": true,
    "total": 20,
-   "kept": 2,
+   "kept": 7,
    "undated": 0
   },
   {
@@ -30,7 +30,7 @@
    "http": 200,
    "ok": true,
    "total": 32,
-   "kept": 1,
+   "kept": 2,
    "undated": 0
   },
   {
@@ -50,7 +50,7 @@
    "http": 200,
    "ok": true,
    "total": 25,
-   "kept": 0,
+   "kept": 1,
    "undated": 0
   },
   {
@@ -60,7 +60,7 @@
    "http": 200,
    "ok": true,
    "total": 25,
-   "kept": 1,
+   "kept": 0,
    "undated": 0
   },
   {
@@ -110,7 +110,7 @@
    "http": 200,
    "ok": true,
    "total": 6,
-   "kept": 1,
+   "kept": 0,
    "undated": 0
   },
   {
@@ -120,7 +120,7 @@
    "http": 200,
    "ok": true,
    "total": 15,
-   "kept": 4,
+   "kept": 6,
    "undated": 0
   },
   {
@@ -150,7 +150,7 @@
    "http": 200,
    "ok": true,
    "total": 26,
-   "kept": 3,
+   "kept": 1,
    "undated": 0
   },
   {
@@ -160,7 +160,7 @@
    "http": 200,
    "ok": true,
    "total": 30,
-   "kept": 6,
+   "kept": 4,
    "undated": 0
   },
   {
@@ -190,18 +190,162 @@
    "http": 200,
    "ok": true,
    "total": 15,
-   "kept": 4,
+   "kept": 5,
    "undated": 0
   }
  ],
  "items": [
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
+   "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
+   "published_utc": "2026-12-27T23:02+00:00",
+   "summary": "<p>Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan, according to a report Saturday from Chinese financial news outlet Caixin. The attacks, the most recent of which took place [&#8230;]</p>\n<p>The post <a href=\"https://siliconan"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+   "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+   "published_utc": "2026-12-27T22:33+00:00",
+   "summary": "<p>Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography. Covered by the safeguards for now are Gemini 4 Carbon, the flagship model Google released in October, and Gemini 4 Neon, a midtier model that arrived in November. According to [&#8230;]</p>\n<p>The post <a href=\"https://siliconangl"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published_utc": "2026-12-27T19:28+00:00",
+   "summary": "<p>Article URL: <a href=\"https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51077249\">https://news.ycombinator.com/item?id=51077249</a></p>\n<p>Points: 131</p>\n<p># Comments: 69</p>"
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-12-27T19:00+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg\" /><p>Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance.</"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published_utc": "2026-12-27T16:40+00:00",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "published_utc": "2026-12-27T15:37+00:00",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+  },
+  {
+   "category": "iot",
+   "source": "IoT Business News",
+   "title": "Video Telematics: Why Edge Computing Matters for Connected Fleets",
+   "url": "https://iotbusinessnews.com/2026/12/27/video-telematics-why-edge-computing-matters-for-connected-fleets/",
+   "published_utc": "2026-12-27T15:29+00:00",
+   "summary": "<p><img alt=\"\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2026/06/video-telematics-truck.jpg\" width=\"800\" /></p>\n<p>Video telematics relies on edge computing to handle high-definition video, run AI models, and manage data efficiently. This approach reduces costs, ensures timely alerts, and strengthens data governan"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "published_utc": "2026-12-27T13:29+00:00",
+   "summary": "<p>Article URL: <a href=\"https://epoch.ai/data-insights/nvidia-euv-capacity-share\">https://epoch.ai/data-insights/nvidia-euv-capacity-share</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51073598\">https://news.ycombinator.com/item?id=51073598</a></p>\n<p>Points: 327</p>\n<p># Comments: 244</p>"
+  },
+  {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "published_utc": "2026-12-27T12:25+00:00",
+   "summary": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_pr"
+  },
+  {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "published_utc": "2026-12-27T11:54+00:00",
+   "summary": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>\n<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience a"
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+   "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-12-27T11:18+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/12/bend-formal-autoresearch-loops/en/headerimage/generatedHeaderImage-1798356344545.jpg\" /><p>Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, "
+  },
+  {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "published_utc": "2026-12-27T10:05+00:00",
+   "summary": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that takin"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "published_utc": "2026-12-27T09:16+00:00",
+   "summary": "<p>Article URL: <a href=\"https://www.nippon.com/en/articles/-/58275\">https://www.nippon.com/en/articles/-/58275</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072023\">https://news.ycombinator.com/item?id=51072023</a></p>\n<p>Points: 480</p>\n<p># Comments: 245</p>"
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+   "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-12-27T06:06+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg\" /><p>Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurat"
+  },
+  {
+   "category": "iot",
+   "source": "CNX Software",
+   "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
+   "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+   "published_utc": "2026-12-27T04:58+00:00",
+   "summary": "<div><img alt=\"XIAO CH32X035\" class=\"attachment-medium size-medium wp-post-image\" height=\"466\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/XIAO-CH32X035-720x466.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPI"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "published_utc": "2026-12-27T04:46+00:00",
+   "summary": "<p>Article URL: <a href=\"https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070459\">https://news.ycombinator.com/item?id=51070459</a></p>\n<p>Points: 139</p"
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+   "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-12-27T00:40+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/12/types-make-agents-no-better/en/headerimage/generatedHeaderImage-1798329026199.jpg\" /><p>Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast "
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "published_utc": "2026-12-26T23:38+00:00",
+   "summary": "<p>Article URL: <a href=\"https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models\">https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068225\">https://news.ycombinator.com/item?id=51068225</a></p>\n<p>Points: 136</p>\n<p># C"
+  },
   {
    "category": "ai",
    "source": "Hacker News (AI, 100+ pts)",
    "title": "Ask HN: How are you hoping to build a business in the AI era?",
    "url": "https://news.ycombinator.com/item?id=51063812",
    "published_utc": "2026-12-26T17:23+00:00",
-   "summary": "<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063812\">https://news.ycombinator.com/item?id=51063812</a></p>\n<p>Points: 155</p>\n<p># Comments: 183</p>"
+   "summary": "<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063812\">https://news.ycombinator.com/item?id=51063812</a></p>\n<p>Points: 212</p>\n<p># Comments: 347</p>"
   },
   {
    "category": "infra",
@@ -217,7 +361,7 @@
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
    "published_utc": "2026-12-26T16:19+00:00",
-   "summary": "<p>Article URL: <a href=\"https://epoch.ai/data-insights/laptop-open-models-eci-gap\">https://epoch.ai/data-insights/laptop-open-models-eci-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062875\">https://news.ycombinator.com/item?id=51062875</a></p>\n<p>Points: 664</p>\n<p># Comments: 272</p>"
+   "summary": "<p>Article URL: <a href=\"https://epoch.ai/data-insights/laptop-open-models-eci-gap\">https://epoch.ai/data-insights/laptop-open-models-eci-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062875\">https://news.ycombinator.com/item?id=51062875</a></p>\n<p>Points: 1165</p>\n<p># Comments: 462</p>"
   },
   {
    "category": "infra",
@@ -298,118 +442,6 @@
    "url": "https://www.cnx-software.com/2026/12/26/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/",
    "published_utc": "2026-12-26T04:00+00:00",
    "summary": "<div><img alt=\"DeskNob sample interfaces for music playback, temperature control, timers, and weather monitoring\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/DeskNob-sample-interfaces-for-music-playback-temperature-control-timers-and-weather-monitoring-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p"
-  },
-  {
-   "category": "devops",
-   "source": "The New Stack",
-   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
-   "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
-   "published_utc": "2026-12-25T20:09+00:00",
-   "summary": "<img alt=\"Tangled wires with a purple background\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent"
-  },
-  {
-   "category": "devops",
-   "source": "The New Stack",
-   "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
-   "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
-   "published_utc": "2026-12-25T16:16+00:00",
-   "summary": "<img alt=\"Earendil logo\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/25f183b8-screenshot-tool-20261225112757-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ship"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "Pelican brass band Christmas carols",
-   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-   "published_utc": "2026-12-25T15:45+00:00",
-   "summary": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican ca"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "published_utc": "2026-12-25T15:21+00:00",
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-   "published_utc": "2026-12-25T11:31+00:00",
-   "summary": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.<"
-  },
-  {
-   "category": "mgmt",
-   "source": "InfoQ Culture & Methods",
-   "title": "Presentation: All Tech Debt is NOT Created Equal",
-   "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Culture+%26+Methods",
-   "published_utc": "2026-12-25T11:00+00:00",
-   "summary": "<img src=\"https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/mediumimage/medium-1795610109924.jpeg\" /><p>Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate technical trade-offs into dollar-based business cases for leader"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Presentation: All Tech Debt is NOT Created Equal",
-   "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-12-25T11:00+00:00",
-   "summary": "<img src=\"https://res.infoq.com/presentations/prioritizing-technical-debt-business-case/en/mediumimage/medium-1795610109924.jpeg\" /><p>Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate technical trade-offs into dollar-based business cases for leader"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Insider",
-   "title": "Designing trustworthy Edge AI systems",
-   "url": "https://www.iotinsider.com/technical-article/designing-trustworthy-edge-ai-systems/",
-   "published_utc": "2026-12-25T09:00+00:00",
-   "summary": "The &#8220;Edge&#8221; is at the forefront of artificial intelligence (AI) deployment as organisations move intelligence from centralised Cloud servers to the devices where data is generated. The goal is to enable autonomous systems that can make fast, informed decisions without relying on a constant Cloud connection. As organisations race to deploy increasingly intelligent products, they&#8230;"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "datasette-sparklines 0.1",
-   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-   "published_utc": "2026-12-25T08:57+00:00",
-   "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwil"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-   "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-12-25T06:06+00:00",
-   "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and "
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-   "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
-   "published_utc": "2026-12-25T02:35+00:00",
-   "summary": "<p>Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI. The move comes as China seeks ways to accelerate progress in its chipmaking industry amid the threat of stiffer U.S. semiconductor export controls. MiniMax said [&#8230;]</p>\n<p>The po"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Chinese podcast platform blocks Anthropic’s ‘aggressive’ web crawlers, accusing it of double standards",
-   "url": "https://siliconangle.com/2026/12/24/chinese-podcast-platform-blocks-anthropics-aggressive-web-crawlers-accusing-it-of-double-standards/",
-   "published_utc": "2026-12-25T01:47+00:00",
-   "summary": "<p>Anthropic PBC has repeatedly cried foul at Chinese artificial intelligence firms for allegedly “distilling” its models to enhance their own, but now it’s getting a taste of its own medicine after being accused of aggressively scraping data from Chinese podcasters. The accusation comes from WavPub, which is one of the largest hosting and discovery platforms [&#8230;]</p>\n<p>The post <a href=\"htt"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Trump says he will sign chip-focused Export Controls Modernization Act",
-   "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
-   "published_utc": "2026-12-24T23:42+00:00",
-   "summary": "<p>U.S. President Donald Trump today said he plans to sign the chip export legislation passed by Congress on Monday. “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. He added that he intends to sign the legislation in the near future. Until now, [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-fo"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-   "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
-   "published_utc": "2026-12-24T23:22+00:00",
-   "summary": "<p>Artificial intelligence systems would be barred from marrying, owning property or sitting on a corporate board in Texas under a new state Senate bill that classifies AI as a product rather than a person. Republican state Senator Angela Paxton of McKinney filed the legislation, Senate Bill 594, on Dec. 18. Paxton and supporters of the [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2"
   }
  ]
 }
