@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T23:20:04+00:00",
+ "generated_utc": "2026-12-29T23:19:47+00:00",
  "window_hours": 48,
  "status": [
   {
@@ -9,7 +9,7 @@
    "http": 200,
    "ok": true,
    "total": 30,
-   "kept": 3,
+   "kept": 1,
    "undated": 0
   },
   {
@@ -17,10 +17,9 @@
    "name": "Hacker News (AI, 100+ pts)",
    "url": "https://hnrss.org/newest?q=LLM+OR+AI+OR+agent&points=100",
    "http": 200,
-   "used_url": "https://hnrss.org/frontpage?points=100",
    "ok": true,
-   "total": 16,
-   "kept": 15,
+   "total": 20,
+   "kept": 6,
    "undated": 0
   },
   {
@@ -30,18 +29,15 @@
    "http": 200,
    "ok": true,
    "total": 32,
-   "kept": 5,
+   "kept": 8,
    "undated": 0
   },
   {
    "category": "iot",
    "name": "IoT Analytics",
    "url": "https://iot-analytics.com/feed/",
-   "http": 200,
-   "ok": true,
-   "total": 10,
-   "kept": 0,
-   "undated": 0
+   "ok": false,
+   "error": "Remote end closed connection without response"
   },
   {
    "category": "iot",
@@ -60,7 +56,7 @@
    "http": 200,
    "ok": true,
    "total": 25,
-   "kept": 1,
+   "kept": 2,
    "undated": 0
   },
   {
@@ -70,7 +66,7 @@
    "http": 200,
    "ok": true,
    "total": 10,
-   "kept": 2,
+   "kept": 4,
    "undated": 0
   },
   {
@@ -80,7 +76,7 @@
    "http": 301,
    "ok": true,
    "total": 10,
-   "kept": 0,
+   "kept": 1,
    "undated": 0
   },
   {
@@ -109,7 +105,7 @@
    "url": "https://feed.infoq.com/culture-methods/",
    "http": 200,
    "ok": true,
-   "total": 6,
+   "total": 5,
    "kept": 1,
    "undated": 0
   },
@@ -120,7 +116,7 @@
    "http": 200,
    "ok": true,
    "total": 15,
-   "kept": 10,
+   "kept": 7,
    "undated": 0
   },
   {
@@ -139,7 +135,7 @@
    "url": "https://feed.infoq.com/Devops/",
    "http": 200,
    "ok": true,
-   "total": 14,
+   "total": 11,
    "kept": 1,
    "undated": 0
   },
@@ -150,7 +146,7 @@
    "http": 200,
    "ok": true,
    "total": 26,
-   "kept": 4,
+   "kept": 10,
    "undated": 0
   },
   {
@@ -160,7 +156,7 @@
    "http": 200,
    "ok": true,
    "total": 30,
-   "kept": 9,
+   "kept": 16,
    "undated": 0
   },
   {
@@ -170,7 +166,7 @@
    "http": 200,
    "ok": true,
    "total": 20,
-   "kept": 2,
+   "kept": 3,
    "undated": 0
   },
   {
@@ -190,11 +186,323 @@
    "http": 200,
    "ok": true,
    "total": 15,
-   "kept": 10,
+   "kept": 15,
    "undated": 0
   }
  ],
  "items": [
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+   "published_utc": "2026-12-29T23:10+00:00",
+   "summary": "<p>An anonymous author who reportedly used artificial intelligence today posted to GitHub what is claimed to be a proof of a major part of the Langlands program, a set of conjectures dating back to the 1960s that is often referred to as the grand unified theory of mathematics. The repository, published under the account name [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/12/29/ai"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+   "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+   "published_utc": "2026-12-29T22:55+00:00",
+   "summary": "<img alt=\"Neon\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"682\" src=\"https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request</p>\n<p>The po"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+   "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+   "published_utc": "2026-12-29T22:28+00:00",
+   "summary": "<p>Researchers at vulnerability patching startup Wakefield today published details of a 26-year-old bug in the GNU C Library that can give a local user root access on most major Linux distributions through standard &#8220;set user identification&#8221; programs such as su. Tracked as CVE-2026-136270, the bug was patched upstream on Dec. 8, but according to the [&#8230;]</p>\n<p>The post <a href=\"ht"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Israel, China reportedly doubling down on military robots",
+   "url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+   "published_utc": "2026-12-29T21:03+00:00",
+   "summary": "<p>Two recent reports have shed new light on efforts by Israel and China to procure military robots. Israeli tech publication CTech reported late Monday that the country’s military is setting up a dedicated robots branch. The group will oversee an effort to speed up the pace at which autonomous systems are procured. Its first priority [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/202"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published_utc": "2026-12-29T20:36+00:00",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
+  },
+  {
+   "category": "ai",
+   "source": "Simon Willison",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "published_utc": "2026-12-29T20:24+00:00",
+   "summary": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p>\n<p><img alt=\"A grid of 25 video thumbnails - day on"
+  },
+  {
+   "category": "iot",
+   "source": "Embedded.com",
+   "title": "ST Unveils 50-W GaN Flyback Reference Design for LED SMPS",
+   "url": "https://www.embedded.com/st-unveils-50-w-gan-flyback-reference-design-for-led-smps/",
+   "published_utc": "2026-12-29T20:00+00:00",
+   "summary": "<p>STMicroelectronics has introduced the EVL101G50FLT, a 50-W LED SMPS reference design built around the HVLED101 flyback controller. The design combines current shaping, GaN switching with lossless current sensing, and a planar transformer to address stringent power-factor and efficiency regulations, targeting lighting and consumer electronics applications. Typical applications include single-sta"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published_utc": "2026-12-29T19:17+00:00",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "Should you still roll your own AI SRE?",
+   "url": "https://thenewstack.io/diy-ai-sre-limits/",
+   "published_utc": "2026-12-29T17:28+00:00",
+   "summary": "<img alt=\"In this episode of The New Stack podcast, Palo Alto Networks&#039; Cortex XCOR Sam Farid, senior engineering manager, and Nate Heinrich, principal product manager, revisit their recommendation that companies experiment with building their own AI site reliability engineers (SREs) before investing in commercial solutions.\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" heig"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+   "url": "https://thenewstack.io/opencode-code-mode-api/",
+   "published_utc": "2026-12-29T17:26+00:00",
+   "summary": "<img alt=\"Illustration of man standing in front of several locked doors\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"724\" src=\"https://cdn.thenewstack.io/media/2026/12/19c33d22-milhad-67peepejqic-unsplash-1024x724.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Anomaly is the company behind an open source AI coding agent called OpenCode,"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+   "url": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/",
+   "published_utc": "2026-12-29T17:15+00:00",
+   "summary": "<p>Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.” According to the announcement, the Series A funding round attracted more than 20 strategic and financial investors, including Ant Group, a [&#8230;]</p>\n<p>Th"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "published_utc": "2026-12-29T16:32+00:00",
+   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+   "url": "https://thenewstack.io/claude-opus-vs-fable/",
+   "published_utc": "2026-12-29T16:30+00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"768\" src=\"https://cdn.thenewstack.io/media/2026/12/7ebb29ba-anthropic-claude-wide-shot-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same sco"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "Meet Blood, the new programming language from the company behind OpenCode",
+   "url": "https://thenewstack.io/opencode-blood-web-framework/",
+   "published_utc": "2026-12-29T16:00+00:00",
+   "summary": "<img alt=\"Blood home page by Anomaly\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"576\" src=\"https://cdn.thenewstack.io/media/2026/12/41e83a37-screenshot-tool-20261229205148-1024x576.png\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Blood, Anomaly’s new programming language, now has an experimental web framework that compiles to WebAssembly"
+  },
+  {
+   "category": "devops",
+   "source": "The New Stack",
+   "title": "What comes after the IDE?",
+   "url": "https://thenewstack.io/future-ide-coding-agents/",
+   "published_utc": "2026-12-29T15:30+00:00",
+   "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image wp-stateless-item\" height=\"569\" src=\"https://cdn.thenewstack.io/media/2026/12/c557d2b4-x-technology-kqsbfms4mqq-unsplash-1024x569.jpg\" style=\"display: block; margin: auto; margin-bottom: 20px;\" width=\"1024\" /><p>Two years ago, AI coding tools were still mostly relegated to autocomplete and a chat pane in an IDE like</p>\n<p>The post <a href=\"h"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "published_utc": "2026-12-29T15:00+00:00",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "published_utc": "2026-12-29T14:43+00:00",
+   "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]"
+  },
+  {
+   "category": "iot",
+   "source": "CNX Software",
+   "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
+   "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+   "published_utc": "2026-12-29T13:15+00:00",
+   "summary": "<div><img alt=\"Hiwonder WonderDuck bipedal robot in white, yellow, black, and blue\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Hiwonder-WonderDuck-bipedal-robot-in-white-yellow-black-and-blue-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Hiwonder WonderDuck is a 15-DOF bipedal robot duck based on"
+  },
+  {
+   "category": "iot",
+   "source": "Embedded.com",
+   "title": "Microamp-Hour Positioning: A New Metric for IoT Location",
+   "url": "https://www.embedded.com/microamp-hour-positioning-a-new-metric-for-iot-location/",
+   "published_utc": "2026-12-29T13:00+00:00",
+   "summary": "<p>Centimeter-level accuracy receives much of the attention in positioning. Real-time kinematic (RTK) GNSS achieves it by tracking the carrier phase of satellite signals and correcting the result with data from a nearby reference station. Surveying, precision agriculture, and autonomous vehicles depend on it. For the billions of battery-powered IoT devices now being deployed, a different [...]</p>"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "published_utc": "2026-12-29T12:28+00:00",
+   "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]"
+  },
+  {
+   "category": "iot",
+   "source": "RCR Wireless",
+   "title": "Let’s Get Digital Wrapped 2026",
+   "url": "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026",
+   "published_utc": "2026-12-29T12:00+00:00",
+   "summary": "In this special year-end episode, Carrie Charles revisits ten standout moments from 2026, featuring digital infrastructure leaders Dan Leaf of GUGLI, Jeff Uphues of DC BLOX, Raul Martynek of DataBank,&#8230;"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "published_utc": "2026-12-29T11:37+00:00",
+   "summary": "<p>Article URL: <a href=\"https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html\">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51102198\">https://news.ycombinator.com/item?id="
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "published_utc": "2026-12-29T10:56+00:00",
+   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]"
+  },
+  {
+   "category": "iot",
+   "source": "IoT Business News",
+   "title": "How to Choose a Payout API for IoT-Driven Rewards and Incentive Programs",
+   "url": "https://iotbusinessnews.com/2026/12/29/iot-driven-rewards-payout-api/",
+   "published_utc": "2026-12-29T10:09+00:00",
+   "summary": "<p><img alt=\"Smart thermostat triggering a $50 demand response reward displayed on a smartphone alongside a gift card.\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2026/12/IoT-based-rewards.jpg\" width=\"800\" /></p>\n<p>How businesses can integrate payout APIs with IoT platforms to automate customer rewards, energy inc"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "published_utc": "2026-12-29T09:16+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]"
+  },
+  {
+   "category": "iot",
+   "source": "IoT Insider",
+   "title": "Seven fibre predictions for 2027: the AI era gets physical",
+   "url": "https://www.iotinsider.com/industries/ai/seven-fibre-predictions-for-2027-the-ai-era-gets-physical/",
+   "published_utc": "2026-12-29T09:00+00:00",
+   "summary": "Every December, I’m asked what comes next. This year my answer is that one of the most important parts of AI is in the trays, ducts and racks underneath. Fibre used to sit near the end of a project plan. Increasingly, it now decides how quickly a facility can go live, how efficiently its GPUs&#8230;"
+  },
+  {
+   "category": "infra",
+   "source": "BleepingComputer",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "published_utc": "2026-12-29T08:14+00:00",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]"
+  },
+  {
+   "category": "infra",
+   "source": "Data Center Dynamics",
+   "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+   "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+   "published_utc": "2026-12-29T08:01+00:00",
+   "summary": "<p>Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects</p>"
+  },
+  {
+   "category": "iot",
+   "source": "CNX Software",
+   "title": "$99 16-channel USB 3.0 open-source hardware logic analyzer can work with AI agents (through an MCP server)",
+   "url": "https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/",
+   "published_utc": "2026-12-29T08:00+00:00",
+   "summary": "<div><img alt=\"Logic Boole 16 open-source hardware logic analyzer raspberry pi\" class=\"attachment-medium size-medium wp-post-image\" height=\"521\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Logic-Boole-16-open-source-hardware-logic-analyzer-raspberry-pi-720x521.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Near Field Supply&#8217;s Logic Boole 16 is a 16-channel USB 3.0"
+  },
+  {
+   "category": "swe",
+   "source": "InfoQ Development",
+   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+   "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
+   "published_utc": "2026-12-29T06:03+00:00",
+   "summary": "<img src=\"https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg\" /><p>Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol "
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "AI is making everything sound the same",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "published_utc": "2026-12-29T05:47+00:00",
+   "summary": "<p>Article URL: <a href=\"https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/\">https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51099528\">https://news.ycombinator.com/item?id=51099528</a></p>\n<p>Points: 154</p>\n<p># Comments: 81</p>"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "published_utc": "2026-12-29T04:13+00:00",
+   "summary": "<p>Article URL: <a href=\"https://emeraldbook.org/news/dec-2526-2/\">https://emeraldbook.org/news/dec-2526-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51098769\">https://news.ycombinator.com/item?id=51098769</a></p>\n<p>Points: 453</p>\n<p># Comments: 225</p>"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads",
+   "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+   "published_utc": "2026-12-29T04:10+00:00",
+   "summary": "<p>OpenAI Group PBC said today it has added live iPhone and iPad application previews to its coding tool Codex Cloud. As a result, users can now describe an app they want to build to ChatGPT on their iPhone, take it for a spin and request edits, all without touching a Mac computer. The announcement builds [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/12/28/openais-codex-cloud-ad"
+  },
+  {
+   "category": "iot",
+   "source": "CNX Software",
+   "title": "Wireless-Tag WT32S31-86S – An 86-type Smart Home control panel with ESP32-S31, 3.95-inch touchscreen, PoE, and RS485",
+   "url": "https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/",
+   "published_utc": "2026-12-29T04:00+00:00",
+   "summary": "<div><img alt=\"Wireless Tag WT32S31 86S 86 type smart home control panel with ESP32 S31, a 3.95 inch touchscreen, PoE, and RS485\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Wireless-Tag-WT32S31-86S-86-type-smart-home-control-panel-with-ESP32-S31-a-3.95-inch-touchscreen-PoE-and-RS485-720x480.jpg\" style=\"margin-bottom"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+   "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+   "published_utc": "2026-12-29T03:32+00:00",
+   "summary": "<p>Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The report suggests that investors worry OpenAI doesn’t have any meaningful path to generating consistent revenue after it [&#8230;]</p>\n<p>The po"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Hackers breach Ansible Galaxy automation workflow registry",
+   "url": "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+   "published_utc": "2026-12-29T01:19+00:00",
+   "summary": "<p>Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. The incident was made public today by Lava Labs Inc., a provider of cybersecurity software for data center operators. The disclosure comes two days after the startup discovered the breach. Lava believes that the cyberattack [&#8230;]</p>\n<p>The post <a hre"
+  },
+  {
+   "category": "iot",
+   "source": "CNX Software",
+   "title": "Rockchip RK3588 gets additional open-source Windows 11 GPU & VPU drivers",
+   "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/",
+   "published_utc": "2026-12-29T00:00+00:00",
+   "summary": "<div><img alt=\"Radxa ROCK 5T Windows 11 Minecraft\" class=\"attachment-medium size-medium wp-post-image\" height=\"405\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Radxa-ROCK-5T-Windows-11-Minecraft-720x405.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see t"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Donut Robotics to show off a humanoid robot users control with their brain waves",
+   "url": "https://siliconangle.com/2026/12/28/donut-robotics-to-show-off-a-humanoid-robot-users-control-with-their-brain-waves/",
+   "published_utc": "2026-12-28T23:38+00:00",
+   "summary": "<p>Japanese humanoid robot developer Donut Robotics Co. Ltd. today announced that it will demonstrate a version of its cinnamon 2 humanoid that users can control with their brain waves at CES 2027 in Las Vegas next week. With the demonstration, Donut Robotics is pitching a new role for humanoid robots as a body for people [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2026/12/28/donut"
+  },
+  {
+   "category": "infra",
+   "source": "SiliconANGLE",
+   "title": "Singapore charges Megaspeed over Nvidia server shipments",
+   "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+   "published_utc": "2026-12-28T23:30+00:00",
+   "summary": "<p>Singapore Sunday charged Megaspeed with illegally supplying servers powered by Nvidia Corp. chips to another company. Megaspeed, the neocloud at the center of the Alice Huang scandal, was charged under a local anti-money-laundering law. The development comes about a week after officials revealed that they had found a legal basis to take the company to [&#8230;]</p>\n<p>The post <a href=\"https://"
+  },
   {
    "category": "infra",
    "source": "SiliconANGLE",
@@ -244,38 +552,6 @@
    "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]"
   },
   {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "published_utc": "2026-12-28T20:39+00:00",
-   "summary": "<p>Article URL: <a href=\"https://edison-land.github.io/fraude/?lang=en\">https://edison-land.github.io/fraude/?lang=en</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093899\">https://news.ycombinator.com/item?id=51093899</a></p>\n<p>Points: 162</p>\n<p># Comments: 18</p>"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Check if Claude's trojan ran on your device",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "published_utc": "2026-12-28T20:36+00:00",
-   "summary": "<p>Article URL: <a href=\"https://github.com/LayoutXML/Umber-Finch-check\">https://github.com/LayoutXML/Umber-Finch-check</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093851\">https://news.ycombinator.com/item?id=51093851</a></p>\n<p>Points: 429</p>\n<p># Comments: 139</p>"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Time to DeClaude",
-   "url": "https://de-claude.net/",
-   "published_utc": "2026-12-28T20:36+00:00",
-   "summary": "<p>Article URL: <a href=\"https://de-claude.net/\">https://de-claude.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093837\">https://news.ycombinator.com/item?id=51093837</a></p>\n<p>Points: 763</p>\n<p># Comments: 154</p>"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-   "published_utc": "2026-12-28T20:16+00:00",
-   "summary": "<p>Article URL: <a href=\"https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/\">https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093501\">https://news.ycombinator.com/item?id=51093501</a></p>\n<p>Points: 442</p>\n<p># Comments: 206</p>"
-  },
-  {
    "category": "iot",
    "source": "Embedded.com",
    "title": "Aptiv, Nvidia Expand Collaboration for Physical AI",
@@ -292,28 +568,12 @@
    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]"
   },
   {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "published_utc": "2026-12-28T19:51+00:00",
-   "summary": "<p>Article URL: <a href=\"https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer\">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51093131\">https://news.ycombinator.com/item?id=51093131</a></p>\n<p>Points: 179</p>\n<p># Comments: 78</p>"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "What will enter the public domain in 2027?",
-   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "published_utc": "2026-12-28T19:39+00:00",
-   "summary": "<p>Article URL: <a href=\"https://publicdomainreview.org/features/entering-the-public-domain/2027/\">https://publicdomainreview.org/features/entering-the-public-domain/2027/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51092981\">https://news.ycombinator.com/item?id=51092981</a></p>\n<p>Points: 213</p>\n<p># Comments: 54</p>"
-  },
-  {
    "category": "swe",
    "source": "InfoQ Development",
    "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
    "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
    "published_utc": "2026-12-28T19:00+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg\" /><p>This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone rel"
+   "summary": "<img src=\"https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg\" /><p>This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of Gl"
   },
   {
    "category": "infra",
@@ -334,18 +594,10 @@
   {
    "category": "ai",
    "source": "Hacker News (AI, 100+ pts)",
-   "title": "Major breach of Ansible's official registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "published_utc": "2026-12-28T17:00+00:00",
-   "summary": "<p>Article URL: <a href=\"https://lava.security/blog/ansible-galaxy-compromise\">https://lava.security/blog/ansible-galaxy-compromise</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090466\">https://news.ycombinator.com/item?id=51090466</a></p>\n<p>Points: 392</p>\n<p># Comments: 88</p>"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "published_utc": "2026-12-28T16:52+00:00",
-   "summary": "<p>Article URL: <a href=\"https://github.com/fournarin/claymation\">https://github.com/fournarin/claymation</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090336\">https://news.ycombinator.com/item?id=51090336</a></p>\n<p>Points: 524</p>\n<p># Comments: 94</p>"
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published_utc": "2026-12-28T18:06+00:00",
+   "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091536\">https://news.ycombinator.com/item?id=51091536</a></p>\n<p>Points: 16"
   },
   {
    "category": "devops",
@@ -362,14 +614,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
    "published_utc": "2026-12-28T15:45+00:00",
    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "QBasically",
-   "url": "https://www.qbasically.com/",
-   "published_utc": "2026-12-28T15:40+00:00",
-   "summary": "<p>Article URL: <a href=\"https://www.qbasically.com/\">https://www.qbasically.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089265\">https://news.ycombinator.com/item?id=51089265</a></p>\n<p>Points: 197</p>\n<p># Comments: 84</p>"
   },
   {
    "category": "infra",
@@ -404,30 +648,6 @@
    "summary": "<img src=\"https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg\" /><p>Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures.</p> <i>By Leela Kumili</i>"
   },
   {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "OpenSSH 10.7",
-   "url": "https://www.openssh.org/releasenotes.html",
-   "published_utc": "2026-12-28T13:41+00:00",
-   "summary": "<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 479</p>\n<p># Comments: 122</p>"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Microsoft Teams now lets admins block custom file extensions",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-   "published_utc": "2026-12-28T13:28+00:00",
-   "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "published_utc": "2026-12-28T13:07+00:00",
-   "summary": "<p><a href=\"https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086990\">https://news.ycombinator.com/item?id=51086990</a></p>\n<p>Points: 264</p>\n<p># Comments: 57</p>"
-  },
-  {
    "category": "iot",
    "source": "Embedded.com",
    "title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?",
@@ -438,26 +658,10 @@
   {
    "category": "ai",
    "source": "Hacker News (AI, 100+ pts)",
-   "title": "FastAPI now supports MCP (powered by FastMCP)",
-   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-   "published_utc": "2026-12-28T12:43+00:00",
-   "summary": "<p>Article URL: <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086720\">https://news.ycombinator.com/item?id=51086720</a></p>\n<p>Points: 182</p>\n<p># Comments: 44</p>"
-  },
-  {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "published_utc": "2026-12-28T12:36+00:00",
-   "summary": "<p>Article URL: <a href=\"https://twitter.com/centendwiz/status/2137249654743941211\">https://twitter.com/centendwiz/status/2137249654743941211</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086611\">https://news.ycombinator.com/item?id=51086611</a></p>\n<p>Points: 1712</p>\n<p># Comments: 510</p>"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "published_utc": "2026-12-28T12:23+00:00",
-   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]"
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "published_utc": "2026-12-28T12:39+00:00",
+   "summary": "<p>Article URL: <a href=\"https://somebodygpt.com/\">https://somebodygpt.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086663\">https://news.ycombinator.com/item?id=51086663</a></p>\n<p>Points: 398</p>\n<p># Comments: 181</p>"
   },
   {
    "category": "swe",
@@ -540,14 +744,6 @@
    "summary": "<p>Yet to be deployed in live grid operations</p>"
   },
   {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "US launches airstrikes on Cuba",
-   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-   "published_utc": "2026-12-28T07:39+00:00",
-   "summary": "<p><a href=\"https://www.reuters.com/live/live-trump-says-us-has-launched-military-strike-against-cuba-2026-12-28/\" rel=\"nofollow\">https://www.reuters.com/live/live-trump-says-us-has-launched...</a><p><a href=\"https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military\" rel=\"nofollow\">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike...</a><p><a href=\"https://www.cnn.co"
-  },
-  {
    "category": "swe",
    "source": "InfoQ Development",
    "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
@@ -564,20 +760,20 @@
    "summary": "<div><img alt=\"Ketibry Bluetooth keyboard and foldable smartphone stand in black and white\" class=\"attachment-medium size-medium wp-post-image\" height=\"480\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/Ketibry-Bluetooth-keyboard-and-foldable-smartphone-stand-in-black-and-white-720x480.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Ketibry is a portable accessory for any "
   },
   {
-   "category": "ai",
-   "source": "Hacker News (AI, 100+ pts)",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "published_utc": "2026-12-28T02:32+00:00",
-   "summary": "<p>Article URL: <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">https://twitter.com/addyosmani/status/2137276318526148657</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080837\">https://news.ycombinator.com/item?id=51080837</a></p>\n<p>Points: 2807</p>\n<p># Comments: 746</p>"
-  },
-  {
    "category": "infra",
    "source": "SiliconANGLE",
    "title": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production",
    "url": "https://siliconangle.com/2026/12/27/sk-hynixs-next-gen-eight-layer-hbm4e-memory-chip-enters-mass-production/",
    "published_utc": "2026-12-28T02:08+00:00",
    "summary": "<p>South Korean semiconductor giant SK hynix Inc. said today it has started mass producing its next-generation high-bandwidth memory chip HBM4E as it looks to get a head start on its local rival, Samsung Electronics Co. Ltd. The eight-layer HMB4E chip is the first from any chipmaker to enter mass production. The company said it provides [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.com/2"
+  },
+  {
+   "category": "ai",
+   "source": "Hacker News (AI, 100+ pts)",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "published_utc": "2026-12-28T00:19+00:00",
+   "summary": "<p>Article URL: <a href=\"https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/\">https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079804\">https://news.ycombinator.com/item?id=51079804</a></p>\n<p>Points: 186</p>\n<p># Comments: 159</p>"
   },
   {
    "category": "iot",
@@ -602,110 +798,6 @@
    "url": "https://siliconangle.com/2026/12/27/once-a-premium-perk-xs-long-form-articles-are-now-free-for-anyone-to-publish/",
    "published_utc": "2026-12-27T23:31+00:00",
    "summary": "<p>Social network X Corp., formerly Twitter and now part of Space Exploration Technologies Corp., has opened up its Articles feature to all users, allowing free account holders to publish long-form content on the platform for the first time. The change was announced on Christmas Eve by Mridul Singhai, who works on product engineering at X, [&#8230;]</p>\n<p>The post <a href=\"https://siliconangle.co"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "More than 50 Chinese payment firms targeted by hackers using AI tools",
-   "url": "https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/",
-   "published_utc": "2026-12-27T23:02+00:00",
-   "summary": "<p>Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan. That&#8217;s according to a report Saturday from Chinese financial news outlet Caixin. The attacks, the most recent of which took place [&#8230;]</p>\n<p>The post <a href=\"http"
-  },
-  {
-   "category": "infra",
-   "source": "SiliconANGLE",
-   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
-   "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
-   "published_utc": "2026-12-27T22:33+00:00",
-   "summary": "<p>Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography. Covered by the safeguards for now are Gemini 4 Carbon, the flagship model Google released in October, and Gemini 4 Neon, a midtier model that arrived in November. According to [&#8230;]</p>\n<p>The post <a href=\"https://siliconangl"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-   "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-12-27T19:00+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg\" /><p>Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance.</"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "published_utc": "2026-12-27T16:40+00:00",
-   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
-  },
-  {
-   "category": "infra",
-   "source": "BleepingComputer",
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "published_utc": "2026-12-27T15:37+00:00",
-   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
-  },
-  {
-   "category": "iot",
-   "source": "IoT Business News",
-   "title": "Video Telematics: Why Edge Computing Matters for Connected Fleets",
-   "url": "https://iotbusinessnews.com/2026/12/27/video-telematics-why-edge-computing-matters-for-connected-fleets/",
-   "published_utc": "2026-12-27T15:29+00:00",
-   "summary": "<p><img alt=\"\" class=\"attachment-medium size-medium wp-post-image\" height=\"360\" src=\"https://iotbusinessnews.com/WordPress/wp-content/uploads/2026/06/video-telematics-truck.jpg\" width=\"800\" /></p>\n<p>Video telematics relies on edge computing to handle high-definition video, run AI models, and manage data efficiently. This approach reduces costs, ensures timely alerts, and strengthens data governan"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "Publishing Git repos with a static site generator",
-   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-   "published_utc": "2026-12-27T12:25+00:00",
-   "summary": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p>\nLovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_pr"
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "Endings and Beginnings",
-   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-   "published_utc": "2026-12-27T11:54+00:00",
-   "summary": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p>\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p>\n<p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience a"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Bend 2: a New Fast Language for LLMs with Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
-   "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-12-27T11:18+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/12/bend-formal-autoresearch-loops/en/headerimage/generatedHeaderImage-1798356344545.jpg\" /><p>Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, "
-  },
-  {
-   "category": "ai",
-   "source": "Simon Willison",
-   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-   "published_utc": "2026-12-27T10:05+00:00",
-   "summary": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>\n<p>It used to be that takin"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-   "url": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-12-27T06:06+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/12/claude-local-machine/en/headerimage/claude-1798269403127.jpeg\" /><p>Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurat"
-  },
-  {
-   "category": "iot",
-   "source": "CNX Software",
-   "title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
-   "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
-   "published_utc": "2026-12-27T04:58+00:00",
-   "summary": "<div><img alt=\"XIAO CH32X035\" class=\"attachment-medium size-medium wp-post-image\" height=\"466\" src=\"https://www.cnx-software.com/wp-content/uploads/2026/12/XIAO-CH32X035-720x466.jpg\" style=\"margin-bottom: 10px;\" width=\"720\" /></div>\n<p>Seeed Studio has just launched its cheapest XIAO board so far: the XIAO CH32X035. The one-dollar board features a 48 MHz WCH CH32X035 RISC-V microcontroller, 18 GPI"
-  },
-  {
-   "category": "swe",
-   "source": "InfoQ Development",
-   "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
-   "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Development",
-   "published_utc": "2026-12-27T00:40+00:00",
-   "summary": "<img src=\"https://res.infoq.com/news/2026/12/types-make-agents-no-better/en/headerimage/generatedHeaderImage-1798329026199.jpg\" /><p>Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast "
   }
  ]
 }
